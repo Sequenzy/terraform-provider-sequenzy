@@ -1,0 +1,20 @@
+# Binaries
+terraform-provider-sequenzy
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+dist/
+
+# Test and coverage artifacts
+*.test
+*.out
+coverage.txt
+
+# Terraform local state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfvars
